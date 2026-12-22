@@ -31,6 +31,18 @@
 $ npm install
 ```
 
+## Database setup
+
+Create a local `.env` from `.env.example` and set `DATABASE_URL` to your MySQL connection string. Then apply the migrations and seed the initial data:
+
+```powershell
+Copy-Item .env.example .env
+npx prisma migrate dev
+npx prisma db seed
+```
+
+The application listens on port `3000` by default; set `PORT` to use another port.
+
 ## Compile and run the project
 
 ```bash
